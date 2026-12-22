@@ -1,24 +1,38 @@
-# Python Files
+# 🐍 Python Files — Learning Archive & Projects
 
-My Python learning archive — course notes, class practice, homework and small experiments collected over time.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Files](https://img.shields.io/badge/Files-6250-informational?style=flat)
+![Python files](https://img.shields.io/badge/Python%20files-1000%2B-success?style=flat)
 
-## What's inside
-- **Courses & classes:** `CWH Python Course with Notes/`, `CodeMate/`, `CodeMate PythonJan/`, `PythonClass/`, `PythonSep2025/`, `sepBatchOnline/`, `PythonHomework/`, `pythonPractice/`
-- **Web & backend notes:** `DjangoNotes/`
-- **Data:** `DataScience/`, `DataSciencePython/`, `NumpyPractice/`, `PythonSQL/`, `SQL/`
-- **DSA:** `PythonWithDSA/`
-- **Automation & scraping:** `seleniumDemo/`, `pythonScrap/`
-- **GUI:** `TkinterPractice/`
-- **Experiments:** `GadgetsInsta/`, `SuperPrimeDeals/`
-- **Notes:** `Python-Notes.pdf`
+My complete Python journey in one repo — **1,000+ Python files**: courses, class practice, DSA, Django, data science, automation and real projects.
 
-## How to use
-Browse a topic folder and run any script with:
+## ⭐ Featured projects
 
+| Project | What it is |
+|---|---|
+| [SuperPrimeDeals](SuperPrimeDeals/) | Django deals/e-commerce project |
+| [Django To-Do](PythonWithDSA/todoProject/) | To-do web app (Django) |
+| [Manthan Chatbot](PythonWithDSA/ManthanChatbot/) | Python chatbot |
+| [Flipkart & Amazon Scrapers](pythonScrap/) | Web scraping projects |
+| [Selenium Automation](seleniumDemo/) | Browser automation demos |
+| [GadgetsInsta](GadgetsInsta/) | Instagram/gadgets experiment |
+
+## 📚 Learning folders
+
+| Area | Folders |
+|---|---|
+| Courses & classes | `CWH Python Course with Notes` · `CodeMate` · `PythonClass` · `PythonSep2025` · `sepBatchOnline` · `PythonHomework` · `pythonPractice` |
+| DSA | `PythonWithDSA` — arrays, linked list, sorting, stack & more, numbered step-by-step |
+| Web / backend | `DjangoNotes` |
+| Data | `DataScience` · `DataSciencePython` · `NumpyPractice` · `PythonSQL` · `SQL` |
+| GUI | `TkinterPractice` |
+| Notes | `Python-Notes.pdf` |
+
+## ▶️ Run any script
 ```bash
 python filename.py
 ```
+Some folders need extra packages (NumPy, Selenium, Django) — check the imports at the top of the file.
 
-Some folders may need extra packages (e.g. NumPy, Selenium, Django) — check imports at the top of each file.
-
-> This is a practice/learning repo, not a single installable project. Finished projects live in [Projects](https://github.com/aadeshlokhande/Projects).
+---
+👤 **Adesh Lokhande** · [GitHub](https://github.com/aadeshlokhande) · [Portfolio](https://aadeshlokhande.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/aadesh-lokhande/)
